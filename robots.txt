@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aidmarketingagency.github.io/dark-horse-plumbing-clover-d14/sitemap.xml
